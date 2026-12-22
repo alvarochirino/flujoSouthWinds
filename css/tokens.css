@@ -1,0 +1,37 @@
+/* Tokens de la línea gráfica Southwinds — copia exacta de frontend/styles/00-tokens-tema.css de la plataforma Atlas Ocoro · Southwinds. Cambie un color aquí y cambia en todo el flujo. */
+:root{
+  --bg:#F5F3EE; --surface:#FFFFFF; --sunken:#EDEAE2; --ink:#14213A; --muted:#566178; --line:#DDD8CC;
+  --navy:#002E6D; --sea:#002E6D; --green:#2E7D4F; --sun:#D69929; --coral:#C8553D;
+  --ok:#2E7D4F; --warn:#B7791F; --bad:#B3362B; --info:#2C5D8A;
+  --st-disp:#2E7D4F; --st-res:#D69929; --st-vend:#002E6D; --st-mora:#B3362B;
+  --c1:#002E6D; --c2:#D69929; --c3:#3C6799; --c4:#E8851A; --c5:#5A9E1B; --c6:#00A39F;
+  --street:#E7E3D9; --verde:#DDEBD2;
+  --gold:#D69929; --gold-ink:#9C6A12; --navy-900:#001B42; --navy-100:#E6ECF4; --on-primary:#FFFFFF;
+  --rail:#001F4D; --rail-2:#002E6D; --land:#E9E3D3; --water:#D7E6F2;
+  --d1:#002E6D; --d2:#3C6799; --d3:#C21FAA; --d4:#007900; --d5:#B6861C; --d6:#E8851A; --d7:#D69929; --d8:#4F9418; --drn:#00A39F;
+  --f-display:"DM Serif Display","Albra",Georgia,"Times New Roman",serif;
+  --f-body:"Montserrat","Segoe UI",Roboto,Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#071428; --surface:#0D1F3B; --sunken:#0A1932; --ink:#EEF2F8; --muted:#A3B2C9; --line:#1E3456;
+  --navy:#9DBBEB; --sea:#D69929; --green:#5CC28A; --sun:#E5B04A; --coral:#F08A70;
+  --ok:#5CC28A; --warn:#E8B330; --bad:#F07264; --info:#7FB0E6;
+  --st-disp:#5CC28A; --st-res:#E5B04A; --st-vend:#8FB0E6; --st-mora:#F07264;
+  --c1:#8FB0E6; --c2:#E5B04A; --c3:#6F9AD6; --c4:#F7A84A; --c5:#8CCB5A; --c6:#33D1CC;
+  --street:#10233F; --verde:#13301F;
+  --gold:#E5B04A; --gold-ink:#E5B04A; --navy-900:#020C1C; --navy-100:#12294A; --on-primary:#071428;
+  --rail:#020E22; --rail-2:#06204A; --land:#1B2C3F; --water:#0A1A30;
+  --d1:#8FB0E6; --d2:#6F9AD6; --d3:#E25ACD; --d4:#3BA33B; --d5:#D9A93E; --d6:#F7A84A; --d7:#E5B04A; --d8:#8CCB5A; --drn:#33D1CC;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#071428; --surface:#0D1F3B; --sunken:#0A1932; --ink:#EEF2F8; --muted:#A3B2C9; --line:#1E3456;
+  --navy:#9DBBEB; --sea:#D69929; --green:#5CC28A; --sun:#E5B04A; --coral:#F08A70;
+  --ok:#5CC28A; --warn:#E8B330; --bad:#F07264; --info:#7FB0E6;
+  --st-disp:#5CC28A; --st-res:#E5B04A; --st-vend:#8FB0E6; --st-mora:#F07264;
+  --c1:#8FB0E6; --c2:#E5B04A; --c3:#6F9AD6; --c4:#F7A84A; --c5:#8CCB5A; --c6:#33D1CC;
+  --street:#10233F; --verde:#13301F;
+  --gold:#E5B04A; --gold-ink:#E5B04A; --navy-900:#020C1C; --navy-100:#12294A; --on-primary:#071428;
+  --rail:#020E22; --rail-2:#06204A; --land:#1B2C3F; --water:#0A1A30;
+  --d1:#8FB0E6; --d2:#6F9AD6; --d3:#E25ACD; --d4:#3BA33B; --d5:#D9A93E; --d6:#F7A84A; --d7:#E5B04A; --d8:#8CCB5A; --drn:#33D1CC;
+  color-scheme:dark}

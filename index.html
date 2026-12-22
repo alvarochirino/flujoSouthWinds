@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Flujos en vivo Southwinds</title>
+<meta name="claude:search" content="Demostración animada, paso a paso, de los procesos de un desarrollo inmobiliario en una plataforma web y una app móvil de residentes. Cada proceso muestra solo a sus actores, el artefacto que viaja entre ellos, la regla de negocio y la pantalla que ve cada uno. Es un diagrama de secuencia en vivo con reproducción, variantes y modo oscuro.">
+<meta name="description" content="Demostración en vivo de los procesos de Southwinds Integrated Development en la plataforma web y la app móvil de residentes.">
+<link rel="icon" type="image/png" href="img/logo-southwinds.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/flujos.css">
+</head>
+<body>
+<header class="cab">
+  <img class="sw" src="img/logo-southwinds.png" alt="Southwinds">
+  <div class="tt"><h1>Flujos en vivo</h1><span>Southwinds Integrated Development · Plataforma Atlas Ocoro</span></div>
+  <div class="esp"></div>
+  <button class="tema" id="tema" type="button"></button>
+  <div class="arq-w"><small>Estructuración técnica</small><img class="arq" src="img/logo-arqplan-negativo.png" alt="ARQPLAN Internacional"></div>
+</header>
+
+<div class="sel-movil"><label class="eyebrow" for="selMovil">Proceso</label><select id="selMovil"></select></div>
+
+<div class="lay">
+  <nav class="nav" id="nav" aria-label="Procesos"></nav>
+  <main>
+    <section class="fh" id="fh"></section>
+
+    <div class="ctl" role="toolbar" aria-label="Reproducción">
+      <button class="b" id="bIni" type="button" aria-label="Volver al inicio"></button>
+      <button class="b" id="bAnt" type="button" aria-label="Paso anterior"></button>
+      <button class="b pri" id="bPlay" type="button" aria-label="Reproducir"></button>
+      <button class="b" id="bSig" type="button" aria-label="Paso siguiente"></button>
+      <button class="b" id="bFin" type="button" aria-label="Ir al resultado"></button>
+      <label class="vel">Velocidad
+        <select id="vel"><option value="0.6">0,6×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label>
+      <div class="linea" id="linea"></div>
+      <span class="cont" id="cont"></span>
+    </div>
+
+    <div class="esc-g">
+      <section class="card escena" id="escena" aria-label="Escenario del proceso"></section>
+      <aside class="card vivo" id="vivo" aria-live="polite"></aside>
+    </div>
+  </main>
+</div>
+
+<footer class="pie">
+  <img class="sw-c" src="img/logo-southwinds.png" alt="Southwinds">
+  <img class="arq-c" src="img/logo-arqplan-color.png" alt="ARQPLAN Internacional">
+  <p>Plataforma <b>Atlas Ocoro</b> · OCORO Software S.R.L. · Estructuración técnica <b>ARQPLAN Internacional</b>. Datos de demostración del desarrollo comercial Paraíso Escondido: al 29-09-2026 Southwinds está en preinversión y el avance, las ventas y la operación son ilustrativos.</p>
+</footer>
+
+<!-- Orden de carga: íconos → actores → pantallas → motor → flujos → interfaz -->
+<script src="js/iconos.js"></script>
+<script src="js/actores.js"></script>
+<script src="js/pantallas.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/flujos/01-propietario-administracion.js"></script>
+<script src="js/flujos/02-comercial.js"></script>
+<script src="js/flujos/03-obra-presupuesto.js"></script>
+<script src="js/flujos/04-clima-territorio.js"></script>
+<script src="js/flujos/05-gobierno-plataforma.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
